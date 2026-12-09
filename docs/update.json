@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.1.0",
+  "versionCode": 6,
+  "versionName": "1.2.0",
   "apkUrl": "https://github.com/dieariel/infordownloader-dist/releases/latest/download/InforDownloader.apk",
-  "sha256": "c5c731779a00366a36bbd978a797a8f978b80b6f7265472d60667205560e3a7c",
-  "sizeBytes": 4001794,
-  "changelog": "Auto-actualización y mejoras de estabilidad.",
+  "sha256": "9470dcb763e8607b63abad6211dd3a0a9fb3f80410457f516364324eef10659a",
+  "sizeBytes": 4019224,
+  "changelog": "Nombre e icono nuevos (Infor Downloader); se quitó el visor de errores de Ajustes; resolvers Dropbox, Drive, MediaFire, OneDrive y pCloud; selector de archivos y mejoras de UX.",
   "publishedAt": "2026-12-09"
 }
