@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.2.3",
+  "versionCode": 10,
+  "versionName": "1.2.4",
   "apkUrl": "https://github.com/dieariel/infordownloader-dist/releases/latest/download/InforDownloader.apk",
-  "sha256": "e20737722ce58a5b254e315e7917e544e1f8fd22834218bf29a37c55c5318d0b",
-  "sizeBytes": 4024555,
-  "changelog": "MediaFire: detección de archivos eliminados y carpetas con varios APK; teclado compacto y headers adaptados para celular; nombre e icono Infor Downloader.",
+  "sha256": "8cbdd11e063dbc15e9667d9bdd3fc61f18f58ace6599623596fe99aa2d448dd9",
+  "sizeBytes": 4027601,
+  "changelog": "Resolvedor genérico de URLs y ping anónimo de instalación; teclado compacto y headers adaptados para celular; MediaFire con detección de eliminados y carpetas.",
   "publishedAt": "2026-12-09"
 }
