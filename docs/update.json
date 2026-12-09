@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.1",
+  "versionCode": 8,
+  "versionName": "1.2.2",
   "apkUrl": "https://github.com/dieariel/infordownloader-dist/releases/latest/download/InforDownloader.apk",
-  "sha256": "e348336e01ac86615d89fcf8bb6e1cfade7867e482d87eb09f55aebee370cc56",
-  "sizeBytes": 4019199,
-  "changelog": "Teclado reorganizado: Limpiar y borrar en la última fila, con Ir de ancho completo; nombre e icono Infor Downloader; se quitó el visor de errores.",
+  "sha256": "2d82d32098dd6295cf316f1fd81b39162ab59c68a78df6ecd2f54368d89e3f82",
+  "sizeBytes": 4022685,
+  "changelog": "Teclado compacto y headers adaptados para celular; MediaFire resuelto con security+dkey y aviso de archivo eliminado; nombre e icono Infor Downloader.",
   "publishedAt": "2026-12-09"
 }
