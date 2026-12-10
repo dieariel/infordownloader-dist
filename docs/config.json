@@ -1,0 +1,15 @@
+{
+  "announcementId": "2026-12-10-1",
+  "announcement": "",
+  "recommendedTitle": "Recomendados",
+  "recommended": [
+    { "code": "9849220", "name": "YouTube Premium" },
+    { "code": "6661040", "name": "BoB+ Videojuegos" },
+    { "code": "912362", "name": "MXL" },
+    { "code": "2737328", "name": "VPN Saltamontes Lite" },
+    { "code": "5885233", "name": "Infor TV" }
+  ],
+  "minVersionCode": 12,
+  "maintenance": false,
+  "maintenanceMessage": "Infor Downloader está en mantenimiento. Probá de nuevo en unos minutos."
+}
